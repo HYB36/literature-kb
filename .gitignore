@@ -1,0 +1,12 @@
+# 默认拒绝：仅追踪本库维护所需的文本文件
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/INDEX.md
+!/papers/
+!/papers/*.md
+!/topics/
+!/topics/*.md
+!/tools/
+!/tools/index.py
